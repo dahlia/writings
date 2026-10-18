@@ -64,7 +64,7 @@ event가 더는 retry되지 않는지 먼저 確認한다. 그 뒤 event data의
 `orderingSequence`를 가지고 `NetlifyMessageQueue.skipOrderingSequence()`를 한 번
 呼出한다. retry될 可能性이 있는 event를 건너뛰면 順序 保證이 깨진다.
 
-현재 Fedify 2.4.0 pre-release를 正確한 버전으로 固定한다. 2.4.0 正式版이 나오면
+현재 Fedify 2.4.4 正式版을 正確한 버전으로 固定한다. 버전을 올릴 때는
 `@fedify/astro`, `@fedify/netlify`, `@fedify/fedify`, `@fedify/postgres`,
 `@fedify/vocab`, `@fedify/vocab-runtime`을 함께 올려야 한다.
 

@@ -19,23 +19,23 @@ importers:
         specifier: 8.1.1
         version: 8.1.1(@types/node@26.1.1)(astro@7.0.7(@astrojs/markdown-remark@7.2.1)(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.2)(@netlify/blobs@11.0.3(patch_hash=b483cfeb8a23f6cc4bb068e59309e0be2cb7402cbda31a591b70b9a4adcc6f4f))(@types/node@26.1.1)(jiti@1.21.7)(sass@1.101.0)(yaml@2.9.0))(babel-plugin-macros@3.1.0)(jiti@1.21.7)(sass@1.101.0)(yaml@2.9.0)
       '@fedify/astro':
-        specifier: 2.4.0-dev.1936
-        version: 2.4.0-dev.1936(@fedify/fedify@2.4.0-dev.1936)(astro@7.0.7(@astrojs/markdown-remark@7.2.1)(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.2)(@netlify/blobs@11.0.3(patch_hash=b483cfeb8a23f6cc4bb068e59309e0be2cb7402cbda31a591b70b9a4adcc6f4f))(@types/node@26.1.1)(jiti@1.21.7)(sass@1.101.0)(yaml@2.9.0))
+        specifier: 2.4.4
+        version: 2.4.4(@fedify/fedify@2.4.4)(astro@7.0.7(@astrojs/markdown-remark@7.2.1)(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.2)(@netlify/blobs@11.0.3(patch_hash=b483cfeb8a23f6cc4bb068e59309e0be2cb7402cbda31a591b70b9a4adcc6f4f))(@types/node@26.1.1)(jiti@1.21.7)(sass@1.101.0)(yaml@2.9.0))
       '@fedify/fedify':
-        specifier: 2.4.0-dev.1936
-        version: 2.4.0-dev.1936
+        specifier: 2.4.4
+        version: 2.4.4
       '@fedify/netlify':
-        specifier: 2.4.0-dev.1936
-        version: 2.4.0-dev.1936(@fedify/fedify@2.4.0-dev.1936)(@netlify/async-workloads@0.0.106(@google-cloud/storage@5.20.5)(@trpc/server@11.18.0(typescript@6.0.3))(@types/react@17.0.93)(autoprefixer@10.5.2(postcss@8.5.16))(graphql@16.14.2)(postcss@8.5.16)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(tailwindcss@3.4.19(yaml@2.9.0))(yaml@2.9.0))
+        specifier: 2.4.4
+        version: 2.4.4(@fedify/fedify@2.4.4)(@netlify/async-workloads@0.0.106(@google-cloud/storage@5.20.5)(@trpc/server@11.18.0(typescript@6.0.3))(@types/react@17.0.93)(autoprefixer@10.5.2(postcss@8.5.16))(graphql@16.14.2)(postcss@8.5.16)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(tailwindcss@3.4.19(yaml@2.9.0))(yaml@2.9.0))
       '@fedify/postgres':
-        specifier: 2.4.0-dev.1936
-        version: 2.4.0-dev.1936(@fedify/fedify@2.4.0-dev.1936)(postgres@3.4.9)
+        specifier: 2.4.4
+        version: 2.4.4(@fedify/fedify@2.4.4)(postgres@3.4.9)
       '@fedify/vocab':
-        specifier: 2.4.0-dev.1936
-        version: 2.4.0-dev.1936
+        specifier: 2.4.4
+        version: 2.4.4
       '@fedify/vocab-runtime':
-        specifier: 2.4.0-dev.1936
-        version: 2.4.0-dev.1936
+        specifier: 2.4.4
+        version: 2.4.4
       '@netlify/async-workloads':
         specifier: 0.0.106
         version: 0.0.106(@google-cloud/storage@5.20.5)(@trpc/server@11.18.0(typescript@6.0.3))(@types/react@17.0.93)(autoprefixer@10.5.2(postcss@8.5.16))(graphql@16.14.2)(postcss@8.5.16)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(tailwindcss@3.4.19(yaml@2.9.0))(yaml@2.9.0)
@@ -1421,46 +1421,46 @@ packages:
   '@fastify/static@9.3.0':
     resolution: {integrity: sha512-9YMYRpCOtMBrqKYWcqiw7ykOrn4D0jogHpJrFS0KGeSuOwzKMM5/mjj7B0CFLVoQ6htqKYw//Zs7APn9DBq05w==}
 
-  '@fedify/astro@2.4.0-dev.1936':
-    resolution: {integrity: sha512-tQuBR5WPk/i3ubgjlDvmhd/yoXWGT1qD3htmf2id/QbjUsWyfjFJu4WWCoEbc7hHmtZwaJVFJdqFE3wqWVugsw==}
+  '@fedify/astro@2.4.4':
+    resolution: {integrity: sha512-w/bmMeDNlDxYhutyKe0mEPIfpcGhtcE0ORPtuud1n6WIkld5f3JQZTbohxWl1uJVJ8zLwjJswg2Tk0gbBhAZ7Q==}
     peerDependencies:
-      '@fedify/fedify': ^2.4.0-dev.1936+3eeeda9a
+      '@fedify/fedify': ^2.4.4
       astro: ^5.0.0 || ^6.0.0 || ^7.0.0
 
-  '@fedify/fedify@2.4.0-dev.1936':
-    resolution: {integrity: sha512-O0usol7gSwMzLCmox2V4G6NuLYk7BSQaHXm7vUwUbHOouXTSkp44wkUwDC/9DV2Ry1DciHRMe+sJicj5oRFryg==}
+  '@fedify/fedify@2.4.4':
+    resolution: {integrity: sha512-HVwzK6gWwdGvGrZa4d70Yfqjl77IXGVUxqRVXqXg1tn54WtisyrcMf6bH4D7XOSdmnAfGMefIG9fOoC93f/kHg==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
-  '@fedify/netlify@2.4.0-dev.1936':
-    resolution: {integrity: sha512-txWTzNJmT4eL9wrdtN1f9iQYgjZ4C+OPZ58L2tlGb7EQ4GCWiosn8HLtHaASXAvJigbbi36f/f4e3CF6CoHEQA==}
+  '@fedify/netlify@2.4.4':
+    resolution: {integrity: sha512-1eTWBgc+G8fxfk6G/WCy5gsXijjI+l1HV6zS0f9+gd++zlQT4zSv040H0WaoKZ5nW3mnRf3QcgrtXkQEKsllMA==}
     peerDependencies:
-      '@fedify/fedify': ^2.4.0-dev.1936+3eeeda9a
+      '@fedify/fedify': ^2.4.4
       '@netlify/async-workloads': ^0.0.106
 
-  '@fedify/postgres@2.4.0-dev.1936':
-    resolution: {integrity: sha512-ySrqBT8aKFx90ZS7hljjDnXNJma7ccTE+xBUdN1toECMxQfwxTxKGqLuSx1S+fotfwPXRdVibIBRKLV66VWK0w==}
+  '@fedify/postgres@2.4.4':
+    resolution: {integrity: sha512-w+rexS1lwnp9964vVdeAnSbWhlHSFlNGPu7dRBxxClbOHK7wghtYpV/X0+e33qm3+LbaUOu3RyFo9OFSrAF8xQ==}
     peerDependencies:
-      '@fedify/fedify': ^2.4.0-dev.1936+3eeeda9a
+      '@fedify/fedify': ^2.4.4
       postgres: ^3.4.7
 
-  '@fedify/uri-template@2.4.0-dev.1936':
-    resolution: {integrity: sha512-6+m9VrqHrBuBuNyA6twPcApCEWqdU/Ndtc+eVrYe3wng/3QwQuSWMR6V22frJWi+iVOwnCaL043xk01T713jqQ==}
+  '@fedify/uri-template@2.4.4':
+    resolution: {integrity: sha512-+Ip0bKwNpEIA2rffNJooWXeUFdgthhhwmxkzIbo0moG3tab4OMEbf5QLzPrqlV1OhPyIQAsKJxnOrc7SILO36g==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
-  '@fedify/vocab-runtime@2.4.0-dev.1936':
-    resolution: {integrity: sha512-WYref9M7PQwCXseaZD858OYshrrEuDv4rpIpr31Z9suJBdnGr3GGSxGNqCtsHXmwp01W5GX7R+lfTX1OjyFhag==}
+  '@fedify/vocab-runtime@2.4.4':
+    resolution: {integrity: sha512-y9deoidVIWhR7LrhZtQe6PqN6u/SVT7+2voRsJg5kTYAgMWk8ZbXSMld1JUXmte6RhPOMMKZKmf99A+VjXplSw==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
-  '@fedify/vocab-tools@2.4.0-dev.1936':
-    resolution: {integrity: sha512-7dXTLPkcg27pBI/qYDn5QU4I6L3BcLZxybuNbeiI95tR29dgL8UFzGx+QRBYNOgxhZY8cdeXyzeqAMUe2umBHg==}
+  '@fedify/vocab-tools@2.4.4':
+    resolution: {integrity: sha512-9OqKFCtGHUEjBwv+pWa7CywkYT6Kfl2P5Azz3aoUHCXRmaUW2H3o2spDIeQWconoNe8LnIUMZ+pjloYVRcWI8g==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
-  '@fedify/vocab@2.4.0-dev.1936':
-    resolution: {integrity: sha512-8epO6XEpciCcs1eEwxNswaZ6Bl96g1/BO7KCeKNBcRZUDomyAqn6LTD8kRscXafhRuHU6MUr4mMR7LZIFhdO5g==}
+  '@fedify/vocab@2.4.4':
+    resolution: {integrity: sha512-2plTRbI7BSylstKvXbDbIvZXxBvbKPHYfNKg1mbubXYKKcBXv/9DCUGE/IBpj1WqmhgoLMtQiyh/uFP8L1TUzw==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
-  '@fedify/webfinger@2.4.0-dev.1936':
-    resolution: {integrity: sha512-mEMt6XMD9vojulKBGOCEjdmMMvxa9kVjs7TLGQBTuGRWp8Nf3ceuV4YHlkc8AcXSta5fQW8VieMC8UBv9ukRtQ==}
+  '@fedify/webfinger@2.4.4':
+    resolution: {integrity: sha512-yJrnKMnkH+nMiUAX+5zDJJwPtpGZAZb9agQkY/4mIs6TmAP8uXa2A1ZW83bBEsNivn6rFeop+ikDDwVz/C/mRQ==}
     engines: {bun: '>=1.1.0', deno: '>=2.0.0', node: '>=22.0.0'}
 
   '@floating-ui/core@1.8.0':
@@ -4328,6 +4328,7 @@ packages:
   cron-parser@4.9.0:
     resolution: {integrity: sha512-p0SaNjrHOnQeR8/VnfGbmg9te2kfyYSQ7Sc/j/6DtPL3JQvKxmjO9TSjNFpujqV3vEYYBvNNvXSxzyksBWAx1Q==}
     engines: {node: '>=12.0.0'}
+    deprecated: v4 is no longer maintained, upgrade to v5
 
   cross-inspect@1.0.1:
     resolution: {integrity: sha512-Pcw1JTvZLSJH83iiGWt6fRcT+BjZlCDRVwYLbUcHzv/CRpB7r0MlSrGbIyQvVSNyGnbt7G4AXuyCiDR3POvZ1A==}
@@ -10708,22 +10709,22 @@ snapshots:
       fastq: 1.20.1
       glob: 13.0.6
 
-  '@fedify/astro@2.4.0-dev.1936(@fedify/fedify@2.4.0-dev.1936)(astro@7.0.7(@astrojs/markdown-remark@7.2.1)(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.2)(@netlify/blobs@11.0.3(patch_hash=b483cfeb8a23f6cc4bb068e59309e0be2cb7402cbda31a591b70b9a4adcc6f4f))(@types/node@26.1.1)(jiti@1.21.7)(sass@1.101.0)(yaml@2.9.0))':
+  '@fedify/astro@2.4.4(@fedify/fedify@2.4.4)(astro@7.0.7(@astrojs/markdown-remark@7.2.1)(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.2)(@netlify/blobs@11.0.3(patch_hash=b483cfeb8a23f6cc4bb068e59309e0be2cb7402cbda31a591b70b9a4adcc6f4f))(@types/node@26.1.1)(jiti@1.21.7)(sass@1.101.0)(yaml@2.9.0))':
     dependencies:
-      '@fedify/fedify': 2.4.0-dev.1936
+      '@fedify/fedify': 2.4.4
       astro: 7.0.7(@astrojs/markdown-remark@7.2.1)(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.2)(@netlify/blobs@11.0.3(patch_hash=b483cfeb8a23f6cc4bb068e59309e0be2cb7402cbda31a591b70b9a4adcc6f4f))(@types/node@26.1.1)(jiti@1.21.7)(sass@1.101.0)(yaml@2.9.0)
 
-  '@fedify/fedify@2.4.0-dev.1936':
+  '@fedify/fedify@2.4.4':
     dependencies:
-      '@fedify/uri-template': 2.4.0-dev.1936
-      '@fedify/vocab': 2.4.0-dev.1936
-      '@fedify/vocab-runtime': 2.4.0-dev.1936
-      '@fedify/webfinger': 2.4.0-dev.1936
+      '@fedify/uri-template': 2.4.4
+      '@fedify/vocab': 2.4.4
+      '@fedify/vocab-runtime': 2.4.4
+      '@fedify/webfinger': 2.4.4
       '@logtape/logtape': 2.2.4
       '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.7.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/core': 2.10.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/sdk-metrics': 2.7.1(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace-base': 2.7.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace-base': 2.10.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.42.0
       '@standard-schema/spec': 1.1.0
       byte-encodings: 1.0.11
@@ -10735,24 +10736,24 @@ snapshots:
       temporal-polyfill: 1.0.1
       urlpattern-polyfill: 10.1.0
 
-  '@fedify/netlify@2.4.0-dev.1936(@fedify/fedify@2.4.0-dev.1936)(@netlify/async-workloads@0.0.106(@google-cloud/storage@5.20.5)(@trpc/server@11.18.0(typescript@6.0.3))(@types/react@17.0.93)(autoprefixer@10.5.2(postcss@8.5.16))(graphql@16.14.2)(postcss@8.5.16)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(tailwindcss@3.4.19(yaml@2.9.0))(yaml@2.9.0))':
+  '@fedify/netlify@2.4.4(@fedify/fedify@2.4.4)(@netlify/async-workloads@0.0.106(@google-cloud/storage@5.20.5)(@trpc/server@11.18.0(typescript@6.0.3))(@types/react@17.0.93)(autoprefixer@10.5.2(postcss@8.5.16))(graphql@16.14.2)(postcss@8.5.16)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(tailwindcss@3.4.19(yaml@2.9.0))(yaml@2.9.0))':
     dependencies:
-      '@fedify/fedify': 2.4.0-dev.1936
+      '@fedify/fedify': 2.4.4
       '@netlify/async-workloads': 0.0.106(@google-cloud/storage@5.20.5)(@trpc/server@11.18.0(typescript@6.0.3))(@types/react@17.0.93)(autoprefixer@10.5.2(postcss@8.5.16))(graphql@16.14.2)(postcss@8.5.16)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(tailwindcss@3.4.19(yaml@2.9.0))(yaml@2.9.0)
       byte-encodings: 1.0.11
       es-toolkit: 1.46.1
       temporal-polyfill: 1.0.1
 
-  '@fedify/postgres@2.4.0-dev.1936(@fedify/fedify@2.4.0-dev.1936)(postgres@3.4.9)':
+  '@fedify/postgres@2.4.4(@fedify/fedify@2.4.4)(postgres@3.4.9)':
     dependencies:
-      '@fedify/fedify': 2.4.0-dev.1936
+      '@fedify/fedify': 2.4.4
       '@logtape/logtape': 2.2.4
       postgres: 3.4.9
       temporal-polyfill: 1.0.1
 
-  '@fedify/uri-template@2.4.0-dev.1936': {}
+  '@fedify/uri-template@2.4.4': {}
 
-  '@fedify/vocab-runtime@2.4.0-dev.1936':
+  '@fedify/vocab-runtime@2.4.4':
     dependencies:
       '@js-temporal/polyfill': 0.5.1
       '@logtape/logtape': 2.2.4
@@ -10763,18 +10764,18 @@ snapshots:
       jsonld: 9.0.0
       pkijs: 3.4.0
 
-  '@fedify/vocab-tools@2.4.0-dev.1936':
+  '@fedify/vocab-tools@2.4.4':
     dependencies:
       '@cfworker/json-schema': 4.1.1
       byte-encodings: 1.0.11
       es-toolkit: 1.46.1
       yaml: 2.9.0
 
-  '@fedify/vocab@2.4.0-dev.1936':
+  '@fedify/vocab@2.4.4':
     dependencies:
-      '@fedify/vocab-runtime': 2.4.0-dev.1936
-      '@fedify/vocab-tools': 2.4.0-dev.1936
-      '@fedify/webfinger': 2.4.0-dev.1936
+      '@fedify/vocab-runtime': 2.4.4
+      '@fedify/vocab-tools': 2.4.4
+      '@fedify/webfinger': 2.4.4
       '@logtape/logtape': 2.2.4
       '@multiformats/base-x': 4.0.1
       '@opentelemetry/api': 1.9.1
@@ -10784,9 +10785,9 @@ snapshots:
       pkijs: 3.4.0
       temporal-polyfill: 1.0.1
 
-  '@fedify/webfinger@2.4.0-dev.1936':
+  '@fedify/webfinger@2.4.4':
     dependencies:
-      '@fedify/vocab-runtime': 2.4.0-dev.1936
+      '@fedify/vocab-runtime': 2.4.4
       '@logtape/logtape': 2.2.4
       '@opentelemetry/api': 1.9.1
       es-toolkit: 1.46.1
@@ -12944,13 +12945,6 @@ snapshots:
       '@opentelemetry/api': 1.9.0
       '@opentelemetry/core': 2.7.1(@opentelemetry/api@1.9.0)
       '@opentelemetry/resources': 2.7.1(@opentelemetry/api@1.9.0)
-      '@opentelemetry/semantic-conventions': 1.42.0
-
-  '@opentelemetry/sdk-trace-base@2.7.1(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.7.1(@opentelemetry/api@1.9.1)
-      '@opentelemetry/resources': 2.7.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.42.0
 
   '@opentelemetry/sdk-trace-node@2.10.0(@opentelemetry/api@1.9.1)':

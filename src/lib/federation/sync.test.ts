@@ -465,7 +465,9 @@ test("createDeployDocumentLoader traverses deploy-origin outbox pages", async ()
   const articles = await collectCurrentArticles(context, outboxUri);
 
   expect(articles.map((current) => current.id)).toEqual([article.id?.href]);
-  expect(loader).toHaveBeenCalledWith(deployedPageUri.href, undefined);
+  expect(loader).toHaveBeenCalledWith(deployedPageUri.href, {
+    suppressError: undefined,
+  });
 });
 
 test("createDeployDocumentLoader leaves other origins unchanged", async () => {
