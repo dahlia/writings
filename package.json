@@ -5,7 +5,7 @@
   "engines": {
     "node": ">=26 <27"
   },
-  "packageManager": "pnpm@11.11.0",
+  "packageManager": "pnpm@12.14.0",
   "scripts": {
     "dev": "node scripts/with-seonbi.mjs astro dev",
     "build": "node scripts/generate-edge-manifest.mjs && node scripts/with-seonbi.mjs astro build && node scripts/verify-build.mjs",
