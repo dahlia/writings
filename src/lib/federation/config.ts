@@ -2,6 +2,7 @@ import { languages, type Language } from "../languages";
 import { site, siteUrl } from "../site";
 
 export const actorIdentifier = "hongminhee";
+export const seonbiIdentifier = "seonbi";
 export const federationOrigin = new URL(
   process.env.FEDERATION_ORIGIN ?? process.env.URL ?? siteUrl,
 ).origin;

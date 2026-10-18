@@ -1,10 +1,22 @@
 import { createFederation, MemoryKvStore, type Context } from "@fedify/fedify";
-import { Article, Create, Link, PUBLIC_COLLECTION } from "@fedify/vocab";
+import {
+  Application,
+  Article,
+  Create,
+  Link,
+  PUBLIC_COLLECTION,
+  Translation,
+} from "@fedify/vocab";
 import { LanguageString } from "@fedify/vocab-runtime";
 import { Temporal } from "temporal-polyfill";
 import { languageFiles, languages, type Language } from "../languages";
 import { siteUrl } from "../site";
-import { actorIdentifier, federationOrigin, maxActivityBytes } from "./config";
+import {
+  actorIdentifier,
+  federationOrigin,
+  maxActivityBytes,
+  seonbiIdentifier,
+} from "./config";
 
 export interface FederatedPostVariant {
   readonly language: Language;
@@ -106,12 +118,13 @@ export function createArticle(
       (variant) => variant.language === post.defaultLanguage,
     ) ?? post.variants[0]!;
   const canonicalUrl = new URL(post.route, siteUrl);
+  const articleId = context.getObjectUri(Article, {
+    year: post.year,
+    month: post.month,
+    slug: post.slug,
+  });
   const article = new Article({
-    id: context.getObjectUri(Article, {
-      year: post.year,
-      month: post.month,
-      slug: post.slug,
-    }),
+    id: articleId,
     attribution: context.getActorUri(actorIdentifier),
     names: [
       fallback.title,
@@ -136,6 +149,27 @@ export function createArticle(
       ),
     ],
     mediaType: "text/html",
+    // Existing posts originate in ko-Kore. The author translates en/ja;
+    // Seonbi derives ko-Hang-KR without a recorded human review.
+    translations: post.variants
+      .filter((variant) => variant.language !== "ko-Kore")
+      .map(
+        (variant) =>
+          new Translation({
+            language: new Intl.Locale(variant.language),
+            translator:
+              variant.language === "ko-Hang-KR"
+                ? context.getObjectUri(Application, {
+                    identifier: seonbiIdentifier,
+                  })
+                : context.getActorUri(actorIdentifier),
+            original: articleId,
+            url: new URL(
+              `index.${languageFiles[variant.language]}.html`,
+              canonicalUrl,
+            ),
+          }),
+      ),
     published: Temporal.Instant.from(post.published),
     updated: Temporal.Instant.from(post.updated),
     urls: [
@@ -201,6 +235,11 @@ export async function assertActivitySizes(
   federation.setObjectDispatcher(
     Article,
     "/ap/articles/{year}/{month}/{slug}",
+    () => null,
+  );
+  federation.setObjectDispatcher(
+    Application,
+    "/ap/applications/{identifier}",
     () => null,
   );
   const context = federation.createContext(

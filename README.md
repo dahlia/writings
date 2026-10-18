@@ -42,6 +42,15 @@ ActivityPub
 ActivityPub을 처음 켠 配布에서는 팔로워에게 一括 發送하지 않는다. 그 뒤의
 新增, 修正, 削除만 `Create`, `Update`, `Delete`로 傳達된다.
 
+[FEP-22cd]의 `translations`로 言語別 飜譯者와 固有 URL을 傳達한다. 現在 글은
+모두 `ko-Kore`가 原文이며, 英語와 日本語는 著者가 直接 飜譯했다.
+`ko-Hang-KR`는 Seonbi의 自動 表記 變換으로 記錄하고, 飜譯者는
+`/ap/applications/seonbi`에서 取得할 수 있는 `Application`으로 表現한다.
+이 리소스는 소프트웨어 識別用이며 配送에는 參與하지 않는다.
+過去의 原文 對照 檢收 이력이 없으므로 `sourceUpdated`는 싣지 않는다.
+다른 原文 言語나 飜譯 方式의 글을 追加하려면 먼저 이 慣例를 代替할
+글別 메타데이터를 導入해야 한다.
+
 配布
 ----
 
@@ -76,4 +85,5 @@ event가 더는 retry되지 않는지 먼저 確認한다. 그 뒤 event data의
 [Netlify Blobs]: https://docs.netlify.com/build/data-and-storage/netlify-blobs/
 [Async Workloads]: https://docs.netlify.com/build/async-workloads/get-started/
 [Seonbi]: https://github.com/dahlia/seonbi
+[FEP-22cd]: https://w3id.org/fep/22cd
 [mise]: https://mise.jdx.dev/

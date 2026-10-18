@@ -32,6 +32,29 @@ async function createTestFederation() {
 }
 
 describe("federation endpoints", () => {
+  test("serves a dereferenceable Seonbi software identity", async () => {
+    const { federation, contextData } = await createTestFederation();
+    const headers = { Accept: "application/activity+json" };
+    const response = await federation.fetch(
+      new Request(`${federationOrigin}/ap/applications/seonbi`, { headers }),
+      { contextData },
+    );
+    expect(response.status).toBe(200);
+    expect(await response.json()).toEqual(
+      expect.objectContaining({
+        id: `${federationOrigin}/ap/applications/seonbi`,
+        type: "Application",
+        name: "Seonbi",
+        url: "https://github.com/dahlia/seonbi",
+      }),
+    );
+    const unknown = await federation.fetch(
+      new Request(`${federationOrigin}/ap/applications/unknown`, { headers }),
+      { contextData },
+    );
+    expect(unknown.status).toBe(404);
+  });
+
   test("WebFinger resolves the handle to the /ap/ actor", async () => {
     const { federation, contextData } = await createTestFederation();
     const response = await federation.fetch(

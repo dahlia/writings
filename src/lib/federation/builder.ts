@@ -1,6 +1,7 @@
 import { createFederationBuilder, type KvStore } from "@fedify/fedify";
 import {
   Accept,
+  Application,
   Article,
   Delete,
   Endpoints,
@@ -17,6 +18,7 @@ import {
   actorSummary,
   actorSummaries,
   outboxPageSize,
+  seonbiIdentifier,
 } from "./config";
 import { createArticle, createPostActivity, type FederatedPost } from "./model";
 import {
@@ -33,6 +35,21 @@ export interface FederationContextData {
 }
 
 export const builder = createFederationBuilder<FederationContextData>();
+
+// A dereferenceable software identity for translation credit, without delivery.
+builder.setObjectDispatcher(
+  Application,
+  "/ap/applications/{identifier}",
+  (context, { identifier }) =>
+    identifier === seonbiIdentifier
+      ? new Application({
+          id: context.getObjectUri(Application, { identifier }),
+          name: "Seonbi",
+          summary: "Automatic conversion from mixed-script Korean to hangul.",
+          url: new URL("https://github.com/dahlia/seonbi"),
+        })
+      : null,
+);
 
 builder
   .setActorDispatcher(
