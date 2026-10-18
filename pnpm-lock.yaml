@@ -246,9 +246,15 @@ importers:
       '@netlify/edge-functions':
         specifier: 3.0.8
         version: 3.0.8
+      '@netlify/skills':
+        specifier: 1.7.0
+        version: 1.7.0
       '@types/node':
         specifier: 26.1.1
         version: 26.1.1
+      modern-web-guidance:
+        specifier: 0.0.194
+        version: 0.0.194
       netlify-cli:
         specifier: 26.2.0
         version: 26.2.0(@types/node@26.1.1)(picomatch@4.0.5)(supports-color@10.2.2)
@@ -2582,6 +2588,10 @@ packages:
   '@netlify/serverless-functions-api@2.16.0':
     resolution: {integrity: sha512-yomP0pYRWPREiAuQbLghz9YbMb2+Mkmk1DMjyXVbIyrJ8QZhEtGcYQWAyl6cgki5CVqnOXvfIrRdLSf8bvxJCA==}
     engines: {node: '>=18.0.0'}
+
+  '@netlify/skills@1.7.0':
+    resolution: {integrity: sha512-ydBCaOwNA+GGaiMW+Em3ashLSTpbVhgvarx7woKGA0qQkGgwWRHwsdvktdKz1BmWMZbZ1tbj7682LB3y1ctNSQ==}
+    hasBin: true
 
   '@netlify/static@3.1.10':
     resolution: {integrity: sha512-DOEVJ8SawvQ/ddWCSzfjqsQOE4GfF+LvxhWuB1OHSFvWnDEyBpobrLO6YWUG3lKq+0OhPBu50XFtKfdQNpUiFA==}
@@ -7079,6 +7089,11 @@ packages:
   modern-tar@0.7.6:
     resolution: {integrity: sha512-sweCIVXzx1aIGTCdzcMlSZt1h8k5Tmk08VNAuRk3IU28XamGiOH5ypi11g6De2CH7PhYqSSnGy2A/EFhbWnVKg==}
     engines: {node: '>=18.0.0'}
+
+  modern-web-guidance@0.0.194:
+    resolution: {integrity: sha512-fjmKYa3NOfHe4vy8KGX1QFCOsihD1fcLyQXNs7zHjQ10MOeVhv9B/L61pMO552GRaEX11m5ILV1HL3ydQAMvuA==}
+    engines: {node: '>=20.0.0', vscode: ^1.90.0}
+    hasBin: true
 
   module-definition@6.0.2:
     resolution: {integrity: sha512-SvAU3lB0+Yjbq55yHY3wkRZBOh+fhU1SnIF3IFbTewv6mtAh7yUT8ACHAJ2mGIJ7tCes2QuCL/cl6m0JSZ/ArA==}
@@ -12705,6 +12720,8 @@ snapshots:
   '@netlify/serverless-functions-api@2.16.0':
     dependencies:
       '@netlify/types': 2.8.0
+
+  '@netlify/skills@1.7.0': {}
 
   '@netlify/static@3.1.10':
     dependencies:
@@ -18470,6 +18487,8 @@ snapshots:
       ufo: 1.6.4
 
   modern-tar@0.7.6: {}
+
+  modern-web-guidance@0.0.194: {}
 
   module-definition@6.0.2:
     dependencies:

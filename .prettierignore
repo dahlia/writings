@@ -3,6 +3,8 @@
 .astro/
 dist/
 node_modules/
+.agents/skills/vitest/
+.agents/skills/web-design-guidelines/
 public_html/
 netlify/edge-functions/content.generated.json
 pnpm-lock.yaml

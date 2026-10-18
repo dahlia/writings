@@ -10,6 +10,10 @@ allowBuilds:
   netlify-cli: true
   sharp: true
   unix-dgram: true
+skills:
+  dirs:
+    - .agents/skills
+    - .claude/skills
 minimumReleaseAgeExclude:
   - prettier@3.9.5
   - "@fedify/astro@2.4.4"
@@ -24,3 +28,10 @@ minimumReleaseAgeExclude:
 patchedDependencies:
   "@netlify/blobs@10.7.9": patches/@netlify__blobs@10.7.9.patch
   "@netlify/blobs@11.0.3": patches/@netlify__blobs@11.0.3.patch
+permissions:
+  "@fedify/fedify":
+    skills: true
+  "@netlify/skills":
+    skills: true
+  modern-web-guidance:
+    skills: true

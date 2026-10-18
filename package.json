@@ -46,7 +46,9 @@
   "devDependencies": {
     "@astrojs/check": "0.9.9",
     "@netlify/edge-functions": "3.0.8",
+    "@netlify/skills": "1.7.0",
     "@types/node": "26.1.1",
+    "modern-web-guidance": "0.0.194",
     "netlify-cli": "26.2.0",
     "prettier": "3.9.5",
     "prettier-plugin-astro": "0.14.1",
