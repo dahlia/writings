@@ -1,6 +1,8 @@
 [tools]
 node = "26"
 pnpm = "12.14.0"
+# Netlify's local Edge server uses `deno eval --allow-scripts`, which Deno 2.9.7 rejects.
+deno = "2.9.5"
 "github:dahlia/seonbi" = "0.5.0"
 "npm:@fedify/cli" = "2.4.4"
 
